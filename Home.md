@@ -7,15 +7,12 @@ This MyBB plugin change forum's language according to the user's browser languag
 
 # Demo:
 
-http://demomybb.tk/
+https://demomybb.tk/
 
 ***
 
 [MyBB Mods Page](https://community.mybb.com/mods.php?action=view&pid=670)
 
-[Support Page](http://halilselcuk.blogspot.com/2016/08/mybb-auto-language-switcher.html)
+[Support Page](https://www.halilselcuk.net/2016/08/mybb-auto-language-switcher.html)
 
-[MyBB Otomatik Dil Değiştirici Eklentisi Türkçe Bilgilendirme ve Yardım](http://halilselcuk.blogspot.com/2016/08/mybb-otomatik-dil-degistirici.html)
-
-
-Apologize for my bad English grammar. I hope it is understandable.
+[MyBB Otomatik Dil Değiştirici Eklentisi Türkçe Bilgilendirme ve Yardım](https://www.halilselcuk.net/2016/08/mybb-otomatik-dil-degistirici.html)
