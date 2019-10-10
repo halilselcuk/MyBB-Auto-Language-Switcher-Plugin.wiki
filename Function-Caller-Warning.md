@@ -10,7 +10,7 @@ You can find this feature on warning.
 ### Add Yourself
 Add this code:
 
-`if(function_exists(otodil)) otodil();`
+`if(function_exists('otodil')) otodil();`
 
 Under this code:
 
