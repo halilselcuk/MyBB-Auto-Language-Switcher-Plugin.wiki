@@ -23,7 +23,7 @@ Under this code:
 `$mybb->post_code = generate_post_check();`
 
 ## Test
-You can test with the [Google Chrome extension called Quick Language Switcher](https://chrome.google.com/webstore/detail/quick-language-switcher/pmjbhfmaphnpbehdanbjphdcniaelfie). Don't forget you must clear your cookies before the test.
+You can test with [Locale Switcher extension](https://chrome.google.com/webstore/detail/locale-switcher/kngfjpghaokedippaapkfihdlmmlafcc). Don't forget you must clear your cookies before the test.
 
 # Update
 ## Update 1.0, 1.1 and 1.2 to 1.2.1
